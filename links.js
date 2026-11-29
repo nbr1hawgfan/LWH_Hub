@@ -24,6 +24,7 @@ window.HUB_CONFIG = {
     { name: 'PDF Tools', url: 'https://pdf.logisticswarehouse.net/', label: 'New', until: '2026-12-31' },
     { name: 'Nissan Inventory', url: 'https://nissan.logisticswarehouse.net/', label: 'New', until: '2026-12-31' },
     { name: 'CFMoto Inventory', url: 'https://cfmoto.logisticswarehouse.net/', label: 'New', until: '2026-12-31' },
+    { name: 'Dock Appointments', url: 'https://schedule.logisticswarehouse.net/', label: 'New', until: '2026-12-31' },
     { name: 'Forklift Certification', url: 'https://nbr1hawgfan.github.io/LWH-Warehouse-Toolkit/?view=forkliftTest', label: 'New', until: '2026-12-31' }
   ]
 };
@@ -81,6 +82,7 @@ window.HUB_SECTIONS = [
       { name: 'Driver Apps', url: 'https://sites.google.com/logisticswarehouse.net/driver-apps/home', desc: 'Driver forms and apps', icon: '🧾', for: ['transportation'] },
       { name: 'Trailer Repair Apps', url: 'https://sites.google.com/logisticswarehouse.net/trailerrepairapps/home', desc: 'Trailer repair requests and tracking', icon: '🔧', for: ['transportation'] },
       { name: 'Trailer Shop', url: 'https://nbr1hawgfan.github.io/LWH_Trailer_Shop/', desc: 'Trailer defect repairs and shop work', icon: '🛠️', for: ['transportation'] },
+      { name: 'Dock Appointments', url: 'https://schedule.logisticswarehouse.net/', desc: 'Carrier dock appointment scheduling and the dock board', icon: '📅', type: 'app', for: ['transportation', 'warehouse', 'managers'] },
       { name: 'Load Check-In', url: 'https://nbr1hawgfan.github.io/LWH_Load_Check-In/', desc: 'Driver check-in for scheduled loads', icon: '🛎️', for: ['transportation', 'warehouse'] },
       { name: 'Yard Check', url: 'https://nbr1hawgfan.github.io/Yard_Check/', desc: 'Count trailers at a customer yard', icon: '🅿️', for: ['transportation'] },
       { name: 'Trailer Dwell', url: 'https://nbr1hawgfan.github.io/Trailer_Dwell/', desc: 'Trailer dwell time at customer sites', icon: '⏳', for: ['transportation', 'managers'] }
