@@ -22,6 +22,8 @@ window.HUB_CONFIG = {
   FEATURED: [
     { name: 'LWH Portals', url: 'https://nbr1hawgfan.github.io/LWH_Portals/', label: 'New', until: '2026-11-30' },
     { name: 'PDF Tools', url: 'https://pdf.logisticswarehouse.net/', label: 'New', until: '2026-12-31' },
+    { name: 'Nissan Inventory', url: 'https://nissan.logisticswarehouse.net/', label: 'New', until: '2026-12-31' },
+    { name: 'CFMoto Inventory', url: 'https://cfmoto.logisticswarehouse.net/', label: 'New', until: '2026-12-31' },
     { name: 'Forklift Certification', url: 'https://nbr1hawgfan.github.io/LWH-Warehouse-Toolkit/?view=forkliftTest', label: 'New', until: '2026-12-31' }
   ]
 };
@@ -69,7 +71,6 @@ window.HUB_SECTIONS = [
       { name: 'Inventory Barcodes', url: 'https://nbr1hawgfan.github.io/LWH-Inventory-Barcodes/', desc: 'Inventory barcode labels', icon: '▥', for: ['warehouse'] },
       { name: 'OneSource Inbound', url: 'https://nbr1hawgfan.github.io/LWH_-OneSource-Inbound/', desc: 'One Source inbound deliveries', icon: '📥', for: ['warehouse'] },
       { name: 'Off-Site WMS', url: 'https://nbr1hawgfan.github.io/OFF-Site-WMS/', desc: 'Backup outbound loads and BOLs', icon: '📤', for: ['warehouse', 'managers'] },
-      { name: 'Nissan', url: 'https://nbr1hawgfan.github.io/LWH-Nissan/', desc: 'Nissan inventory and dispositions', icon: '🚗', for: ['warehouse'] },
       { name: 'Nissan Scrap', url: 'https://nbr1hawgfan.github.io/LWH_Nissan-Scrap/', desc: 'Nissan scrap tracking', icon: '♻️', for: ['warehouse'] }
     ]
   },
@@ -97,7 +98,10 @@ window.HUB_SECTIONS = [
       { name: 'LWH Portals', url: 'https://nbr1hawgfan.github.io/LWH_Portals/', desc: 'Customer Portal and Mobile Portal in one app', icon: 'assets/icons/lwh-portals.png', type: 'app', for: ['customers', 'warehouse', 'managers'] },
       { name: 'Customer Portal', url: 'https://portal.logistics-warehouse.biz/Default.aspx', desc: 'Customer inventory and reports portal', icon: '🌐', for: ['customers', 'managers'] },
       { name: 'One Source Inventory', url: 'https://nbr1hawgfan.github.io/ONEPH_Inventory/', desc: 'One Source inventory — Zero St, 5th St, Van Buren', icon: '📦', for: ['customers', 'managers'] },
-      { name: 'TRAFO Inventory', url: 'https://nbr1hawgfan.github.io/TRAFO_Inventory/', desc: 'TRAFO customer inventory', icon: '📦', for: ['customers', 'managers'] }
+      { name: 'TRAFO Inventory', url: 'https://nbr1hawgfan.github.io/TRAFO_Inventory/', desc: 'Trane inventory and cycle counts', icon: '📦', for: ['customers', 'managers'] },
+      { name: 'FRAWI Inventory', url: 'https://nbr1hawgfan.github.io/FRAWI_Inventory/', desc: 'Franklin inventory and cycle counts', icon: '📦', for: ['customers', 'managers'] },
+      { name: 'Nissan Inventory', url: 'https://nissan.logisticswarehouse.net/', desc: 'Nissan units (ArcBest) — inventory, history and tags', icon: '🚗', type: 'app', for: ['customers', 'warehouse', 'managers'] },
+      { name: 'CFMoto Inventory', url: 'https://cfmoto.logisticswarehouse.net/', desc: 'CFMoto units (ArcBest, WHSE30) — inventory, history and tags', icon: '🏍️', type: 'app', for: ['customers', 'warehouse', 'managers'] }
     ]
   },
   {

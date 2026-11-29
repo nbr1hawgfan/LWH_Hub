@@ -158,7 +158,9 @@
   var URL_ = 'https://tjivcqxnkftujceumdtx.supabase.co/rest/v1/rpc/app_usage_summary';
   var KEY = 'sb_publishable_PYlWSW6-Gi-QZl91IXUq0Q_W5mO3sDT';
   // Every app that carries the tracking snippet. Keep in sync when a new app gets it.
-  var ALL_APPS = ['Absence Calendar','BQ Dashboard','Business Card & Label','Customer Shipment Weights','Doc Scanner','Dock Appointments','Driver Personal Time','Driver Toolkit','Employee Timesheet','Fleet View','Forklift Inspections','Forklift Repair Costing','FRAWI Inventory','Inbound Load Tracker','Inventory Label Printer','LoadBoard','LWH COMS','LWH Hub','LWH Portals','Nissan Scrap','Nissan Warehouse','Office Chair Quarterback','Off-Site WMS','OneSource Inbound','ONEPH Inventory','Pallet Bay History','PTO','Safety Training','Tag Generator','Trailer Dwell','Trailer Shop','TRAFO Inventory','Transportation Manager','Warehouse Toolkit'];
+  var ALL_APPS = ['Absence Calendar','BQ Dashboard','Business Card & Label','CFMoto Inventory','Customer Shipment Weights','Doc Scanner','Dock Appointments','Driver Personal Time','Driver Toolkit','Employee Timesheet','Fleet View','Forklift Inspections','Forklift Repair Costing','FRAWI Inventory','Inbound Load Tracker','Inventory Label Printer','LoadBoard','LWH COMS','LWH Hub','LWH Portals','Nissan Inventory','Nissan Scrap','Office Chair Quarterback','Off-Site WMS','OneSource Inbound','ONEPH Inventory','Pallet Bay History','PTO','Safety Training','Tag Generator','Trailer Dwell','Trailer Shop','TRAFO Inventory','Transportation Manager','Warehouse Toolkit'];
+  // Old apps that were replaced. Their history stays in the database but is hidden here.
+  var RETIRED = ['Nissan Warehouse'];   // old LWH-Nissan app, replaced by Nissan Inventory (Nov 2026)
 
   var $ = function (id) { return document.getElementById(id); };
   var store = {}; try { store = window.localStorage; } catch (e) {}
@@ -303,6 +305,8 @@
 
   function show() {
     load().then(function (j) {
+      j.apps = (j.apps || []).filter(function (a) { return RETIRED.indexOf(a.app) < 0; });
+      j.daily = (j.daily || []).filter(function (d) { return RETIRED.indexOf(d.app) < 0; });
       data = j; $('gate').hidden = true; $('dash').hidden = false; render();
     }).catch(function (e) {
       if (e && (e.code === '28000' || /bad pin/.test(e.message || ''))) {
